@@ -1,0 +1,202 @@
+
+text,category
+"I am studying computer science at university",Education
+"My teacher explained the mathematics lesson",Education
+"The students are preparing for their examination",Education
+"I have completed my university assignment",Education
+"The library has many educational books",Education
+"Our professor gave us a programming lecture",Education
+"I am learning English grammar",Education
+"The school organizes science competitions",Education
+"My examination will start next Monday",Education
+"Students should attend their classes regularly",Education
+"I am preparing notes for my final exam",Education
+"The university offers software engineering courses",Education
+"My teacher assigned a research project",Education
+"Education helps people develop knowledge",Education
+"The classroom has thirty students",Education
+"I want to improve my academic performance",Education
+"We are studying natural language processing",Education
+"The college admission process has started",Education
+"I submitted my assignment yesterday",Education
+"Students are learning computer programming",Education
+"میری یونیورسٹی میں آج امتحان ہے",Education
+"استاد نے ہمیں ریاضی کا سبق سمجھایا",Education
+"طلبہ اپنے امتحان کی تیاری کر رہے ہیں",Education
+"میں نے اپنا یونیورسٹی اسائنمنٹ مکمل کر لیا",Education
+"لائبریری میں بہت سی تعلیمی کتابیں ہیں",Education
+"ہمارے پروفیسر نے پروگرامنگ کا لیکچر دیا",Education
+"میں انگریزی گرامر سیکھ رہی ہوں",Education
+"اسکول میں سائنس کا مقابلہ منعقد ہوا",Education
+"میرا امتحان اگلے پیر کو شروع ہوگا",Education
+"طلبہ کو باقاعدگی سے کلاس میں آنا چاہیے",Education
+"میں اپنے فائنل امتحان کے لیے نوٹس بنا رہی ہوں",Education
+"یونیورسٹی میں سافٹ ویئر انجینئرنگ کے کورسز ہیں",Education
+"استاد نے ہمیں تحقیقی منصوبہ دیا",Education
+"تعلیم انسان کو علم اور شعور دیتی ہے",Education
+"کلاس روم میں تیس طلبہ موجود ہیں",Education
+"I am developing a mobile application",Technology
+"Artificial intelligence is changing the world",Technology
+"My computer needs a software update",Technology
+"Python is a popular programming language",Technology
+"The internet connects people around the world",Technology
+"I am learning machine learning algorithms",Technology
+"Cybersecurity protects computer systems",Technology
+"My smartphone has a powerful processor",Technology
+"Cloud computing provides online storage",Technology
+"Software developers create useful applications",Technology
+"Data science helps analyze information",Technology
+"My laptop has a new operating system",Technology
+"Robots can perform automated tasks",Technology
+"Technology improves communication",Technology
+"I am studying database management systems",Technology
+"The website uses artificial intelligence",Technology
+"Computer networks connect multiple devices",Technology
+"Programming requires logical thinking",Technology
+"Digital tools support modern businesses",Technology
+"Machine learning models learn from data",Technology
+"میں ایک موبائل ایپلیکیشن بنا رہی ہوں",Technology
+"مصنوعی ذہانت دنیا کو تبدیل کر رہی ہے",Technology
+"میرے کمپیوٹر کو سافٹ ویئر اپ ڈیٹ چاہیے",Technology
+"پائتھن ایک مقبول پروگرامنگ زبان ہے",Technology
+"انٹرنیٹ دنیا بھر کے لوگوں کو جوڑتا ہے",Technology
+"میں مشین لرننگ کے الگورتھم سیکھ رہی ہوں",Technology
+"سائبر سیکیورٹی کمپیوٹر سسٹمز کی حفاظت کرتی ہے",Technology
+"میرے اسمارٹ فون میں طاقتور پروسیسر ہے",Technology
+"کلاؤڈ کمپیوٹنگ آن لائن اسٹوریج فراہم کرتی ہے",Technology
+"سافٹ ویئر ڈویلپرز مفید ایپلیکیشنز بناتے ہیں",Technology
+"ڈیٹا سائنس معلومات کا تجزیہ کرنے میں مدد دیتی ہے",Technology
+"میرے لیپ ٹاپ میں نیا آپریٹنگ سسٹم ہے",Technology
+"روبوٹس خودکار کام انجام دے سکتے ہیں",Technology
+"ٹیکنالوجی رابطے کو بہتر بناتی ہے",Technology
+"میں ڈیٹا بیس مینجمنٹ سسٹم پڑھ رہی ہوں",Technology
+"یہ ویب سائٹ مصنوعی ذہانت استعمال کرتی ہے",Technology
+"کمپیوٹر نیٹ ورکس کئی آلات کو آپس میں جوڑتے ہیں",Technology
+"پروگرامنگ کے لیے منطقی سوچ ضروری ہے",Technology
+"ڈیجیٹل ٹولز کاروبار میں مدد دیتے ہیں",Technology
+"مشین لرننگ ماڈلز ڈیٹا سے سیکھتے ہیں",Technology
+"I enjoy eating fresh vegetables",Food
+"Chicken biryani is my favorite meal",Food
+"My mother cooked delicious rice",Food
+"I like drinking fresh orange juice",Food
+"Pizza is a popular fast food",Food
+"Vegetables are important for a balanced diet",Food
+"I prepared chicken sandwiches for lunch",Food
+"Fresh fruit provides natural vitamins",Food
+"The restaurant serves traditional Pakistani dishes",Food
+"I love eating homemade food",Food
+"Breakfast is an important meal",Food
+"Rice and lentils are common foods",Food
+"Cooking requires fresh ingredients",Food
+"Chocolate cake is a popular dessert",Food
+"Drinking enough water supports good nutrition",Food
+"I ordered a vegetable burger",Food
+"Fish contains useful nutrients",Food
+"Salad is a healthy food choice",Food
+"The chef prepared spicy chicken karahi",Food
+"Milk is used in many recipes",Food
+"مجھے تازہ سبزیاں کھانا پسند ہے",Food
+"چکن بریانی میرا پسندیدہ کھانا ہے",Food
+"میری والدہ نے مزیدار چاول پکائے",Food
+"مجھے تازہ مالٹے کا جوس پینا پسند ہے",Food
+"پیزا ایک مشہور فاسٹ فوڈ ہے",Food
+"متوازن غذا کے لیے سبزیاں ضروری ہیں",Food
+"میں نے دوپہر کے کھانے کے لیے چکن سینڈوچ بنایا",Food
+"تازہ پھل قدرتی وٹامن فراہم کرتے ہیں",Food
+"ریستوران پاکستانی روایتی کھانے پیش کرتا ہے",Food
+"مجھے گھر کا پکا ہوا کھانا پسند ہے",Food
+"ناشتہ دن کا ایک اہم کھانا ہے",Food
+"چاول اور دال عام کھانے ہیں",Food
+"کھانا پکانے کے لیے تازہ اجزاء ضروری ہیں",Food
+"چاکلیٹ کیک ایک مشہور میٹھا ہے",Food
+"زیادہ پانی پینا اچھی غذا کا حصہ ہے",Food
+"میں نے سبزیوں والا برگر منگوایا",Food
+"مچھلی میں مفید غذائی اجزاء ہوتے ہیں",Food
+"سلاد صحت مند غذا کا انتخاب ہے",Food
+"باورچی نے مزیدار چکن کڑاہی بنائی",Food
+"دودھ کئی کھانوں کی ترکیبوں میں استعمال ہوتا ہے",Food
+"Pakistan won the cricket match yesterday",Sports
+"Football is played around the world",Sports
+"My favorite sport is badminton",Sports
+"The team practiced for the tournament",Sports
+"Cricket players train every day",Sports
+"The football match was exciting",Sports
+"She won a gold medal in athletics",Sports
+"Basketball requires teamwork",Sports
+"The coach prepared a training schedule",Sports
+"Many people enjoy watching cricket",Sports
+"The players are preparing for the final",Sports
+"Swimming is a popular sport",Sports
+"Our school organized a sports competition",Sports
+"The captain scored a winning goal",Sports
+"Tennis players need physical fitness",Sports
+"The team celebrated its victory",Sports
+"Sports help improve physical fitness",Sports
+"The stadium was full of spectators",Sports
+"He practices football every evening",Sports
+"The tournament begins next week",Sports
+"پاکستان نے کل کرکٹ میچ جیت لیا",Sports
+"فٹ بال دنیا بھر میں کھیلا جاتا ہے",Sports
+"میرا پسندیدہ کھیل بیڈمنٹن ہے",Sports
+"ٹیم نے ٹورنامنٹ کے لیے مشق کی",Sports
+"کرکٹ کے کھلاڑی روزانہ تربیت کرتے ہیں",Sports
+"فٹ بال کا میچ بہت دلچسپ تھا",Sports
+"اس نے ایتھلیٹکس میں سونے کا تمغہ جیتا",Sports
+"باسکٹ بال میں ٹیم ورک ضروری ہے",Sports
+"کوچ نے تربیت کا شیڈول تیار کیا",Sports
+"بہت سے لوگ کرکٹ دیکھنا پسند کرتے ہیں",Sports
+"کھلاڑی فائنل کی تیاری کر رہے ہیں",Sports
+"تیراکی ایک مشہور کھیل ہے",Sports
+"ہمارے اسکول میں کھیلوں کا مقابلہ ہوا",Sports
+"کپتان نے جیتنے والا گول کیا",Sports
+"ٹینس کے کھلاڑیوں کو جسمانی فٹنس چاہیے",Sports
+"ٹیم نے اپنی کامیابی کا جشن منایا",Sports
+"کھیل جسمانی صحت بہتر بناتے ہیں",Sports
+"اسٹیڈیم تماشائیوں سے بھرا ہوا تھا",Sports
+"وہ ہر شام فٹ بال کی مشق کرتا ہے",Sports
+"ٹورنامنٹ اگلے ہفتے شروع ہوگا",Sports
+"Exercise is important for good health",Health
+"Doctors recommend regular medical checkups",Health
+"Drinking water helps the body stay hydrated",Health
+"Healthy sleep improves concentration",Health
+"Fruits and vegetables provide essential nutrients",Health
+"Regular exercise supports heart health",Health
+"People should maintain personal hygiene",Health
+"A balanced diet supports a healthy body",Health
+"Doctors help patients recover from illness",Health
+"Mental health is important for everyone",Health
+"Walking every day can improve fitness",Health
+"Proper nutrition supports growth",Health
+"Handwashing helps prevent infections",Health
+"Medical professionals care for patients",Health
+"Rest is important during illness",Health
+"Healthy habits improve quality of life",Health
+"Vaccination helps protect against diseases",Health
+"Fresh air supports general well-being",Health
+"Stress management supports mental wellness",Health
+"Regular checkups help monitor health",Health
+"اچھی صحت کے لیے ورزش ضروری ہے",Health
+"ڈاکٹر باقاعدہ طبی معائنے کا مشورہ دیتے ہیں",Health
+"پانی پینے سے جسم میں نمی برقرار رہتی ہے",Health
+"اچھی نیند توجہ بہتر بناتی ہے",Health
+"پھل اور سبزیاں ضروری غذائی اجزاء فراہم کرتے ہیں",Health
+"باقاعدہ ورزش دل کی صحت بہتر بناتی ہے",Health
+"لوگوں کو ذاتی صفائی کا خیال رکھنا چاہیے",Health
+"متوازن غذا جسم کو صحت مند رکھتی ہے",Health
+"ڈاکٹر مریضوں کو بیماری سے صحت یاب ہونے میں مدد دیتے ہیں",Health
+"ذہنی صحت ہر انسان کے لیے اہم ہے",Health
+"روزانہ پیدل چلنے سے فٹنس بہتر ہوتی ہے",Health
+"مناسب غذا جسمانی نشوونما میں مدد دیتی ہے",Health
+"ہاتھ دھونے سے انفیکشن سے بچاؤ میں مدد ملتی ہے",Health
+"طبی عملہ مریضوں کی دیکھ بھال کرتا ہے",Health
+"بیماری کے دوران آرام ضروری ہے",Health
+"صحت مند عادات زندگی کا معیار بہتر بناتی ہیں",Health
+"ویکسین بیماریوں سے بچاؤ میں مدد دیتی ہے",Health
+"تازہ ہوا عمومی صحت کے لیے مفید ہے",Health
+"ذہنی سکون کے لیے دباؤ کو سنبھالنا ضروری ہے",Health
+"باقاعدہ طبی معائنہ صحت کی نگرانی میں مدد دیتا ہے",Health
+"میں سافٹ ویئر انجینئرنگ کی تعلیم حاصل کر رہی ہوں",Education
+"طلبہ نے آج اپنا امتحان دیا",Education
+"ہماری یونیورسٹی میں نئی کلاس شروع ہوئی",Education
+"میں لائبریری میں کتاب پڑھ رہی ہوں",Education
+"استاد نے ہمیں نیا سبق پڑھایا",Education

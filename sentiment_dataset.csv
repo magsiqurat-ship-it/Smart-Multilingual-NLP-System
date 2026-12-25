@@ -1,0 +1,213 @@
+
+text,sentiment
+"I love my university",Positive
+"This is a wonderful day",Positive
+"I am happy with my results",Positive
+"The teacher explains very well",Positive
+"I enjoy learning Python",Positive
+"My project is excellent",Positive
+"Today was a great experience",Positive
+"I am satisfied with this service",Positive
+"Technology makes learning easier",Positive
+"I feel excited about my future",Positive
+"I am proud of my achievements",Positive
+"My friends are very supportive",Positive
+"The food is delicious",Positive
+"I had a fantastic time today",Positive
+"This application is very helpful",Positive
+"I feel confident about my exam",Positive
+"My new laptop works perfectly",Positive
+"The lecture was interesting",Positive
+"I am grateful for this opportunity",Positive
+"Our team completed the project successfully",Positive
+"I really appreciate your help",Positive
+"The weather is beautiful today",Positive
+"I received excellent feedback",Positive
+"My programming skills are improving",Positive
+"This book is very useful",Positive
+"I had a pleasant conversation",Positive
+"The event was enjoyable",Positive
+"I am delighted with the outcome",Positive
+"Our teacher is very supportive",Positive
+"I look forward to learning more",Positive
+"I hate this application",Negative
+"This service is very bad",Negative
+"I am disappointed with my results",Negative
+"The lesson was confusing",Negative
+"My computer is not working",Negative
+"This is a terrible experience",Negative
+"I am unhappy with the project",Negative
+"The food tastes awful",Negative
+"I do not like this website",Negative
+"The examination was very difficult",Negative
+"I feel frustrated with this problem",Negative
+"The internet connection is terrible",Negative
+"My phone battery drains quickly",Negative
+"The instructions were unclear",Negative
+"I received a disappointing grade",Negative
+"This software keeps crashing",Negative
+"I am tired of waiting",Negative
+"The classroom is very uncomfortable",Negative
+"My assignment has many errors",Negative
+"The presentation was boring",Negative
+"I am worried about the result",Negative
+"The website is difficult to use",Negative
+"I lost my important document",Negative
+"The customer support was unhelpful",Negative
+"I made a serious mistake",Negative
+"The noise is disturbing me",Negative
+"My project failed the test",Negative
+"The service took too long",Negative
+"I am dissatisfied with the quality",Negative
+"Today was a frustrating day",Negative
+"I am attending my university class",Neutral
+"The meeting starts at ten",Neutral
+"I have a computer science book",Neutral
+"The library closes in the evening",Neutral
+"My assignment is due tomorrow",Neutral
+"The teacher gave us a lecture",Neutral
+"I use Python for programming",Neutral
+"The students are in the classroom",Neutral
+"My university is in Karachi",Neutral
+"The computer has a new keyboard",Neutral
+"I have a class on Monday",Neutral
+"The bus arrives at eight",Neutral
+"My brother studies mathematics",Neutral
+"The office opens at nine",Neutral
+"I bought a notebook yesterday",Neutral
+"The exam contains five questions",Neutral
+"My phone is on the table",Neutral
+"The workshop begins next week",Neutral
+"She is reading a newspaper",Neutral
+"We have three lectures today",Neutral
+"The train leaves in the afternoon",Neutral
+"My teacher assigned a new task",Neutral
+"The classroom has twenty desks",Neutral
+"I am using a computer",Neutral
+"The document contains ten pages",Neutral
+"The students submitted their forms",Neutral
+"My course includes programming",Neutral
+"The college is located in Karachi",Neutral
+"I have a meeting tomorrow",Neutral
+"مجھے اپنی یونیورسٹی پسند ہے",Positive
+"آج بہت اچھا دن ہے",Positive
+"میں اپنے نتائج سے خوش ہوں",Positive
+"استاد بہت اچھا سمجھاتے ہیں",Positive
+"مجھے پائتھن سیکھنا پسند ہے",Positive
+"میرا منصوبہ بہترین ہے",Positive
+"آج کا تجربہ بہت اچھا تھا",Positive
+"میں اس خدمت سے مطمئن ہوں",Positive
+"ٹیکنالوجی تعلیم کو آسان بناتی ہے",Positive
+"میں اپنے مستقبل کے لیے پرجوش ہوں",Positive
+"میرے دوست بہت مددگار ہیں",Positive
+"یہ کھانا بہت مزیدار ہے",Positive
+"میرا کمپیوٹر بالکل ٹھیک کام کر رہا ہے",Positive
+"مجھے امتحان میں اچھے نمبر ملے",Positive
+"یہ کتاب بہت مفید ہے",Positive
+"میں اپنی کامیابی پر خوش ہوں",Positive
+"آج کا موسم بہت خوبصورت ہے",Positive
+"ہماری ٹیم نے بہترین کام کیا",Positive
+"مجھے یہ نیا کورس بہت پسند ہے",Positive
+"آپ کی مدد کا بہت شکریہ",Positive
+"میری پڑھائی میں بہتری آ رہی ہے",Positive
+"یہ ایک شاندار موقع ہے",Positive
+"استاد نے بہت اچھا لیکچر دیا",Positive
+"مجھے اپنی کامیابی پر فخر ہے",Positive
+"یہ ایپلیکیشن بہت مفید ہے",Positive
+"آج کی تقریب بہت اچھی تھی",Positive
+"میں اپنے فیصلے سے مطمئن ہوں",Positive
+"میرا انٹرویو بہت اچھا ہوا",Positive
+"میں نئی چیزیں سیکھ کر خوش ہوں",Positive
+"ہم نے اپنا منصوبہ کامیابی سے مکمل کیا",Positive
+"مجھے یہ ایپلیکیشن پسند نہیں ہے",Negative
+"یہ سروس بہت خراب ہے",Negative
+"میں اپنے نتائج سے مایوس ہوں",Negative
+"سبق سمجھنا بہت مشکل تھا",Negative
+"میرا کمپیوٹر کام نہیں کر رہا",Negative
+"یہ بہت برا تجربہ تھا",Negative
+"میں اپنے منصوبے سے خوش نہیں ہوں",Negative
+"کھانے کا ذائقہ خراب ہے",Negative
+"مجھے یہ ویب سائٹ پسند نہیں ہے",Negative
+"امتحان بہت مشکل تھا",Negative
+"میرا انٹرنیٹ بہت سست ہے",Negative
+"یہ سافٹ ویئر بار بار بند ہو جاتا ہے",Negative
+"مجھے اس مسئلے سے پریشانی ہو رہی ہے",Negative
+"میرا موبائل ٹھیک سے کام نہیں کر رہا",Negative
+"مجھے اس نتیجے سے مایوسی ہوئی",Negative
+"یہ ہدایات بالکل واضح نہیں ہیں",Negative
+"آج میرا دن بہت خراب گزرا",Negative
+"کلاس روم بہت شور والا ہے",Negative
+"میری اسائنمنٹ میں بہت غلطیاں ہیں",Negative
+"یہ ویب سائٹ استعمال کرنا مشکل ہے",Negative
+"میں اس معیار سے مطمئن نہیں ہوں",Negative
+"میرا اہم کاغذ گم ہو گیا ہے",Negative
+"مجھے یہ لیکچر بورنگ لگا",Negative
+"میری ٹیم نے کام مکمل نہیں کیا",Negative
+"یہ جگہ بہت غیر آرام دہ ہے",Negative
+"مجھے انتظار کرنا پسند نہیں ہے",Negative
+"میرا امتحان اچھا نہیں ہوا",Negative
+"یہ کھانا بالکل اچھا نہیں ہے",Negative
+"مجھے اس کام میں بہت مشکل پیش آئی",Negative
+"یہ ایک مایوس کن تجربہ تھا",Negative
+"میں یونیورسٹی کی کلاس میں جا رہی ہوں",Neutral
+"میٹنگ دس بجے شروع ہوگی",Neutral
+"میرے پاس کمپیوٹر سائنس کی کتاب ہے",Neutral
+"لائبریری شام کو بند ہوتی ہے",Neutral
+"میرا اسائنمنٹ کل جمع ہونا ہے",Neutral
+"استاد نے ہمیں لیکچر دیا",Neutral
+"میں پروگرامنگ کے لیے پائتھن استعمال کرتی ہوں",Neutral
+"طلبہ کلاس روم میں موجود ہیں",Neutral
+"میری یونیورسٹی کراچی میں ہے",Neutral
+"کمپیوٹر میں نیا کی بورڈ ہے",Neutral
+"میری کلاس پیر کے دن ہے",Neutral
+"بس آٹھ بجے آتی ہے",Neutral
+"میرا بھائی ریاضی پڑھتا ہے",Neutral
+"دفتر نو بجے کھلتا ہے",Neutral
+"میں نے کل ایک نوٹ بک خریدی",Neutral
+"امتحان میں پانچ سوالات ہیں",Neutral
+"میرا فون میز پر رکھا ہے",Neutral
+"ورکشاپ اگلے ہفتے شروع ہوگی",Neutral
+"وہ اخبار پڑھ رہی ہے",Neutral
+"آج ہماری تین کلاسیں ہیں",Neutral
+"ٹرین دوپہر کو روانہ ہوتی ہے",Neutral
+"استاد نے نیا کام دیا ہے",Neutral
+"کلاس روم میں بیس میزیں ہیں",Neutral
+"میں کمپیوٹر استعمال کر رہی ہوں",Neutral
+"اس دستاویز میں دس صفحات ہیں",Neutral
+"طلبہ نے اپنے فارم جمع کرا دیے",Neutral
+"میرے کورس میں پروگرامنگ شامل ہے",Neutral
+"کالج کراچی میں واقع ہے",Neutral
+"میری کل ایک میٹنگ ہے",Neutral
+"The students are waiting outside the classroom",Neutral
+"طلبہ کلاس روم کے باہر انتظار کر رہے ہیں",Neutral
+
+"مجھے نئی چیزیں سیکھ کر بہت خوشی ہوتی ہے",Positive
+"میری محنت کا اچھا نتیجہ نکلا",Positive
+"آج میں نے ایک بہترین کتاب پڑھی",Positive
+"میری دوست نے میری بہت مدد کی",Positive
+"یہ نیا کورس بہت دلچسپ ہے",Positive
+"میں اپنے کام سے بہت مطمئن ہوں",Positive
+"ہماری کلاس میں بہت اچھا ماحول ہے",Positive
+"مجھے اپنا نیا لیپ ٹاپ بہت پسند ہے",Positive
+"آج میرا انٹرویو کامیاب رہا",Positive
+"میں اپنے مستقبل کے بارے میں پُرامید ہوں",Positive
+"میرا موبائل بار بار خراب ہو رہا ہے",Negative
+"مجھے اس کام میں بہت مایوسی ہوئی",Negative
+"آج میرا امتحان بہت برا ہوا",Negative
+"یہ ویب سائٹ بالکل کام نہیں کرتی",Negative
+"میں اس خراب سروس سے تنگ آ چکی ہوں",Negative
+"میری فائل غلطی سے حذف ہو گئی",Negative
+"مجھے اس مسئلے کا حل نہیں مل رہا",Negative
+"میرا منصوبہ ناکام ہو گیا",Negative
+"یہ لیکچر بالکل سمجھ نہیں آیا",Negative
+"میں اس صورتحال سے بہت ناخوش ہوں",Negative
+"آج یونیورسٹی میں دو کلاسیں ہیں",Neutral
+"میرا بھائی کمپیوٹر استعمال کر رہا ہے",Neutral
+"لائبریری میں نئی کتابیں موجود ہیں",Neutral
+"ہماری کلاس گیارہ بجے شروع ہوگی",Neutral
+"میں نے اپنا اسائنمنٹ جمع کروا دیا ہے",Neutral
+"کالج کا دفتر گراؤنڈ فلور پر ہے",Neutral
+"میری دوست کراچی میں رہتی ہے",Neutral
+"آج ہمیں ایک نیا موضوع پڑھایا گیا",Neutral
+"کمپیوٹر میں دو پروگرام انسٹال ہیں",Neutral
+"اگلے ہفتے ہمارا ٹیسٹ ہوگا",Neutral
