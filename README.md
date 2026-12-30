@@ -2,33 +2,34 @@
 
 ### An NLP-Based English and Urdu Text Intelligence System
 
-## Project Overview
-
-This project is developed using Natural Language Processing (NLP) and Machine Learning techniques. It analyzes English and Urdu text and performs three main tasks:
+A machine-learning-based Natural Language Processing (NLP) project that analyzes English and Urdu text through three tasks:
 
 1. **Language Detection:** Identifies whether the input text is English or Urdu.
 2. **Sentiment Analysis:** Classifies text as Positive, Negative, or Neutral.
 3. **Text Classification:** Categorizes text into Education, Technology, Food, Sports, or Health.
 
-The project also demonstrates basic NLP preprocessing techniques and provides a web-based interface using Streamlit.
+## Project Information
 
-## Features
+- **Course:** Natural Language Processing (NLP)
+- **Instructor:** Ma'am Mahnoor
+- **Group Members:**
+  - Quratulabsar Magsi — BSE-23S-194
+  - Atka Rao — BSE-23S-147
+- **Year:** 2026
 
-- English and Urdu language detection.
-- Positive, Negative, and Neutral sentiment analysis.
-- Five-category text classification.
-- Text preprocessing demonstration.
-- Integrated machine learning system.
-- Interactive Streamlit web application.
+## Live Demo
+
+[Open the Streamlit Application](https://smart-multilingual-nlp-system-nzcaxrjuenibhzmzpztwv5.streamlit.app/)
 
 ## Technologies Used
 
 - Python
+- Streamlit
 - Pandas
 - Scikit-learn
 - NLTK
-- Streamlit
 - TF-IDF Vectorization
+- Machine Learning
 
 ## Machine Learning Algorithms
 
@@ -38,79 +39,89 @@ The project also demonstrates basic NLP preprocessing techniques and provides a 
 | Sentiment Analysis | Logistic Regression |
 | Text Classification | Logistic Regression |
 
-Character-level TF-IDF with N-grams is used for feature extraction.
+All three models use TF-IDF character n-gram features.
 
-## Project Files
+## Dataset Details
 
-- `main.py` – Language detection model.
-- `sentiment_model.py` – Sentiment analysis model.
-- `category_model.py` – Text classification model.
-- `integrated_system.py` – Integrated NLP system.
-- `preprocessing_demo.py` – NLP preprocessing demonstration.
-- `app.py` – Streamlit web application.
-- `dataset.csv` – Language detection dataset.
-- `sentiment_dataset.csv` – Sentiment dataset.
-- `category_dataset.csv` – Category classification dataset.
+The project uses three manually prepared datasets:
 
-## Installation and Execution
+| Dataset | Examples | Classes |
+|---|---:|---|
+| Language Detection | 200 | English, Urdu |
+| Sentiment Analysis | 210 | Positive, Negative, Neutral |
+| Text Classification | 225 | Education, Technology, Food, Sports, Health |
 
-### 1. Install Python
-
-Install Python on your computer.
-
-### 2. Install Required Libraries
-
-Run this command in the terminal:
-
-```bash
-python -m pip install pandas scikit-learn nltk streamlit
-```
-
-### 3. Open the Project Folder
-
-Open the project folder in Visual Studio Code.
-
-### 4. Run the Web Application
-
-Execute:
-
-```bash
-python -m streamlit run app.py
-```
-
-The application will open in your web browser.
+The category dataset was expanded with additional English and Urdu examples to improve food and reading-related predictions.
 
 ## Model Evaluation
 
-| Model | Test Accuracy |
+Initial held-out test results:
+
+| Model | Accuracy |
 |---|---:|
 | Language Detection | 100% |
 | Sentiment Analysis | 66.04% |
 | Text Classification | 62% |
 
-*These results are based on the test splits of our manually prepared datasets. Actual performance may vary on new and unseen text.*
+**Note:** These results were obtained using the earlier dataset versions and test splits. The category dataset has since been expanded. These accuracy figures should not be interpreted as guaranteed performance on new or unseen real-world text.
 
-## Limitations
+## Project Features
 
-- The datasets are relatively small.
-- Sentiment and category predictions may sometimes be incorrect.
-- More diverse training examples are required to improve performance.
+- English and Urdu text input.
+- Automatic language detection.
+- Sentiment prediction.
+- Topic/category prediction.
+- Interactive Streamlit interface.
+- Text preprocessing and cleaning.
+- Separate datasets for each NLP task.
+
+## How to Run the Project Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/magsiqurat-ship-it/Smart-Multilingual-NLP-System.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd Smart-Multilingual-NLP-System
+   ```
+
+3. Install the required libraries:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Run the Streamlit application:
+
+   ```bash
+   python -m streamlit run app.py
+   ```
+
+5. Open the local URL shown in the terminal.
+
+## Project Limitations
+
+- The datasets are relatively small and manually prepared.
+- Predictions may not always understand the full context of a sentence.
+- Sentiment and category predictions can be incorrect.
+- The category model selects from five predefined categories, even when a sentence does not clearly belong to any of them.
 
 ## Future Improvements
 
 - Expand the English and Urdu datasets.
-- Improve model accuracy.
-- Explore advanced machine learning and deep learning techniques.
-- Add more languages and text categories.
+- Improve sentiment analysis accuracy.
+- Add an Other or General category.
+- Explore advanced NLP and deep-learning models.
+- Improve handling of mixed English and Urdu text.
 
-## Project Information
+## Conclusion
 
-Course: Natural Language Processing (NLP)  
-Instructor: Maam Mahnoor
-
-Group Members:
-- Quratulabsar Magsi — BSE-23S-194
-- Atka Rao — BSE-23S-147
+This project demonstrates how Natural Language Processing and machine learning can be used to detect languages, analyze sentiment, and classify text. It provides practical experience in dataset preparation, text processing, model training, evaluation, and Streamlit application development.
 
 ---
 
+**Developed as an academic Natural Language Processing project — 2026.**
